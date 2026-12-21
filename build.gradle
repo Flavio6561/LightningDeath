@@ -57,7 +57,7 @@ modrinth {
     changelog = "[Version ${project.version}](https://github.com/Flavio6561/LightningDeath/wiki/Version-changelogs)"
     uploadFile = jar
     versionType = "release"
-    gameVersions = ["26.2"]
+    gameVersions = ["26.2", "26.3", "26.4", "26.4.1"]
     loaders = ["fabric", "quilt"]
 
     dependencies {
